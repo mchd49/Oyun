@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TEST free kick: GOOOOL!  ·  YENİ TOP wall=9.14999771118164
+TEST penalty: GOOOOL!  ·  YENİ TOP
+TEST match: 22 players, passing and AI update complete
+TEST manager: [16, 7] / [66.9879808, 59.113024]
+ALL TESTS PASSED
